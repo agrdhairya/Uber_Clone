@@ -28,7 +28,7 @@ router = APIRouter(
     status_code = status.HTTP_201_CREATED,
 )
 
-def regsiter(
+def register(
     data: RegisterRequest,
     db: Session = Depends(get_db),
 ):
